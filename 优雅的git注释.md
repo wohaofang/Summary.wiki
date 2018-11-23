@@ -1,6 +1,6 @@
 * type: commit 的类型
-# * feat: 新特性
-# * fix: 修改问题
+### # * feat: 新特性
+### # * fix: 修改问题
 * refactor: 代码重构
 * docs: 文档修改
 * style: 代码格式修改, 注意不是 css 修改
