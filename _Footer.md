@@ -1,1 +1,1 @@
-> 只为更美好的明天
+> my heart Will Go On
