@@ -27,3 +27,13 @@ setInterval(() => {
 }, 300);
 // 效果很好，但不推荐使用 
 ```
+## 方案3
+
+```
+document.body.addEventListener('focusin', () => { // 软键盘弹起事件
+  console.log('键盘弹起');
+});
+document.body.addEventListener('focusout', () => { // 软键盘关闭事件
+  console.log('键盘收起');
+});
+```
