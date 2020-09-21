@@ -16,4 +16,16 @@ handleScroll () {
 
 ```
 
+## vue 存在 @scroll="" 事件 可以进行滚动监听
+```
+  <div ref="course"  @scroll="handleScroll"></div>
+
+  methods: {
+    handleScroll() {
+      console.log(this.$refs.course.scrollTop);
+    }
+  }
+
+```
+
 [友情链接](https://blog.csdn.net/wang1006008051/article/details/78003974)
